@@ -1,0 +1,26 @@
+[server]
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#68468F"
+backgroundColor = "#F3EDF9"
+secondaryBackgroundColor = "#FAF7FD"
+textColor = "#34263F"
+borderColor = "#E3D9EC"
+dataframeHeaderBackgroundColor = "#F1EBF7"
+chartCategoricalColors = ["#68468F", "#B37798", "#76968F", "#B7A0D1", "#A29AAC", "#C6A978"]
+chartSequentialColors = ["#F6F0FC", "#DDD0ED", "#BA9ED3", "#9572B3", "#68468F", "#422C5E"]
+baseRadius = "0.75rem"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#281E37"
+secondaryBackgroundColor = "#30233E"
+textColor = "#E9DEF2"
+primaryColor = "#C4A9E5"
+borderColor = "#493654"
