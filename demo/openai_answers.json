@@ -1,0 +1,1095 @@
+{
+  "dataset": "Telco Churn",
+  "generated_at": "2026-12-08T21:55:37.935088+00:00",
+  "model": "gpt-5.6-luna",
+  "source": "Real OpenAI responses generated for the class demo; saved for offline playback.",
+  "settings": {
+    "linear_outcome": "MonthlyCharges",
+    "linear_predictors": [
+      "tenure",
+      "Contract",
+      "InternetService"
+    ],
+    "simple_predictor": "tenure",
+    "comparison_interaction": [
+      "tenure",
+      "Contract"
+    ],
+    "logistic_outcome": "Churn",
+    "positive_class": "Yes",
+    "logistic_predictors": [
+      "tenure",
+      "MonthlyCharges",
+      "Contract",
+      "InternetService"
+    ],
+    "cutoff": 0.5,
+    "test_fraction": 0.2,
+    "random_seed": 42
+  },
+  "facts": {
+    "overview": {
+      "row_count": 7043,
+      "column_count": 21,
+      "duplicate_rows_beyond_first": 0,
+      "columns": [
+        {
+          "Column": "gender",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "SeniorCitizen",
+          "Inferred type": "int64",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "Partner",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "Dependents",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "tenure",
+          "Inferred type": "int64",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "PhoneService",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "MultipleLines",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "InternetService",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "OnlineSecurity",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "OnlineBackup",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "DeviceProtection",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "TechSupport",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "StreamingTV",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "StreamingMovies",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "Contract",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "PaperlessBilling",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "PaymentMethod",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "MonthlyCharges",
+          "Inferred type": "float64",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        },
+        {
+          "Column": "TotalCharges",
+          "Inferred type": "str",
+          "Missing count": 11,
+          "Missing percentage": 0.0015618344
+        },
+        {
+          "Column": "Churn",
+          "Inferred type": "str",
+          "Missing count": 0,
+          "Missing percentage": 0.0
+        }
+      ],
+      "columns_not_shared": 1,
+      "missing_definition": "Nulls and whitespace-only cells"
+    },
+    "churn": {
+      "outcome": "Churn",
+      "positive_class": "yes",
+      "group_by": "Contract",
+      "filter": null,
+      "total_customers": 7043,
+      "valid_outcomes": 7043,
+      "churned_customers": 1869,
+      "overall_rate": 0.26536987,
+      "groups": [
+        {
+          "group": "Month-to-month",
+          "total_customers": 3875,
+          "churned_customers": 1655,
+          "valid_labels": 3875,
+          "churn_rate": 0.42709677,
+          "difference_pp": 16.17269
+        },
+        {
+          "group": "One year",
+          "total_customers": 1473,
+          "churned_customers": 166,
+          "valid_labels": 1473,
+          "churn_rate": 0.11269518,
+          "difference_pp": -15.267469
+        },
+        {
+          "group": "Two year",
+          "total_customers": 1695,
+          "churned_customers": 48,
+          "valid_labels": 1695,
+          "churn_rate": 0.028318584,
+          "difference_pp": -23.705129
+        }
+      ]
+    },
+    "chi_square": {
+      "outcome": "Churn",
+      "group_by": "Contract",
+      "filter": null,
+      "statistic": 1184.5966,
+      "degrees_of_freedom": 2,
+      "p_value": 5.8630383e-258,
+      "rows_used": 7043,
+      "expected_cells_below_five": 0,
+      "counts": [
+        {
+          "group": "Month-to-month",
+          "observed": {
+            "negative": 2220,
+            "positive": 1655
+          },
+          "expected": {
+            "negative": 2846.6918,
+            "positive": 1028.3082
+          }
+        },
+        {
+          "group": "One year",
+          "observed": {
+            "negative": 1307,
+            "positive": 166
+          },
+          "expected": {
+            "negative": 1082.1102,
+            "positive": 390.88982
+          }
+        },
+        {
+          "group": "Two year",
+          "observed": {
+            "negative": 1647,
+            "positive": 48
+          },
+          "expected": {
+            "negative": 1245.1981,
+            "positive": 449.80193
+          }
+        }
+      ],
+      "missing_groups_excluded": true
+    },
+    "linear_comparison": {
+      "outcome": "MonthlyCharges",
+      "predictors": [
+        "tenure",
+        "Contract",
+        "InternetService"
+      ],
+      "simple_predictor": "tenure",
+      "interaction": [
+        "tenure",
+        "Contract"
+      ],
+      "same_training_and_test_rows": true,
+      "training_rows": 5634,
+      "test_rows": 1409,
+      "training_mean_baseline": 64.864253,
+      "models": [
+        {
+          "Model": "Mean baseline",
+          "Coefficients": 1,
+          "Training MSE": 905.20673,
+          "Test MSPE": 905.63744,
+          "Test RMSE": 30.093811,
+          "Test R²": -0.00029028431,
+          "MSPE reduction vs baseline (%)": 0.0
+        },
+        {
+          "Model": "Simple",
+          "Coefficients": 2,
+          "Training MSE": 846.89693,
+          "Test MSPE": 860.94569,
+          "Test RMSE": 29.341876,
+          "Test R²": 0.049072433,
+          "MSPE reduction vs baseline (%)": 4.9348392
+        },
+        {
+          "Model": "Multiple",
+          "Coefficients": 6,
+          "Training MSE": 117.73583,
+          "Test MSPE": 108.6256,
+          "Test RMSE": 10.42236,
+          "Test R²": 0.88002138,
+          "MSPE reduction vs baseline (%)": 88.00562
+        },
+        {
+          "Model": "Interaction",
+          "Coefficients": 8,
+          "Training MSE": 117.44154,
+          "Test MSPE": 108.81235,
+          "Test RMSE": 10.431316,
+          "Test R²": 0.87981511,
+          "MSPE reduction vs baseline (%)": 87.984999
+        }
+      ],
+      "unavailable_models": []
+    },
+    "confusion": {
+      "outcome": "Churn",
+      "positive_class": "Yes",
+      "test_rows": 1409,
+      "cutoff": 0.5,
+      "training_prevalence": 0.26535321,
+      "test_auc": 0.8329187,
+      "metrics": {
+        "TN": 912,
+        "FP": 123,
+        "FN": 193,
+        "TP": 181,
+        "Accuracy": 0.77572747,
+        "Misclassification": 0.22427253,
+        "Precision": 0.59539474,
+        "Recall / TPR": 0.48395722,
+        "TNR": 0.88115942,
+        "FPR": 0.11884058,
+        "FNR": 0.51604278
+      },
+      "false_positive_cost": 1.0,
+      "false_negative_cost": 5.0,
+      "policy_comparison": [
+        {
+          "Policy": "Selected",
+          "Cutoff": 0.5,
+          "Flagged": 304,
+          "Actual positives caught": 181,
+          "Actual positives missed": 193,
+          "FP": 123,
+          "Estimated cost ($)": 1088.0
+        },
+        {
+          "Policy": "0.50",
+          "Cutoff": 0.5,
+          "Flagged": 304,
+          "Actual positives caught": 181,
+          "Actual positives missed": 193,
+          "FP": 123,
+          "Estimated cost ($)": 1088.0
+        },
+        {
+          "Policy": "Training prevalence",
+          "Cutoff": 0.26535321,
+          "Flagged": 613,
+          "Actual positives caught": 298,
+          "Actual positives missed": 76,
+          "FP": 315,
+          "Estimated cost ($)": 695.0
+        }
+      ],
+      "costs_are_assumptions": true
+    }
+  },
+  "questions": [
+    {
+      "panel": "churn",
+      "title": "Where is churn concentrated?",
+      "selection": "churn",
+      "comparison": null,
+      "question": "Using the supplied Contract breakdown, which group has the highest churn rate and the most customers who churned? Include its group size, churn count, and rate. Explain why this association does not prove that changing a contract would prevent churn. Use no more than 90 words.",
+      "answer": "Month-to-month has both the highest churn rate and the most churned customers:\n\n- **Group size:** 3,875 customers  \n- **Churned:** 1,655  \n- **Churn rate:** 42.71%\n\nThis is an association in the supplied data, not proof that changing a customer’s contract would prevent churn. Other factors may influence both contract choice and churn, and the breakdown does not establish a causal effect or account for possible selection differences.",
+      "error": null,
+      "context_hash": "061134a67ee62c8bab28b06ada0604fb10782dc9622ba495630bdefef1496802",
+      "aggregate_context": {
+        "action": "chat",
+        "analysis": "Churn breakdown",
+        "calculated_result": {
+          "action": "explain",
+          "result": "churn",
+          "column_names": [
+            "Churn",
+            "Contract"
+          ],
+          "aggregates": {
+            "outcome": "Churn",
+            "positive_class": "yes",
+            "group_by": "Contract",
+            "filter": null,
+            "total_customers": 7043,
+            "valid_outcomes": 7043,
+            "churned_customers": 1869,
+            "overall_rate": 0.26536987,
+            "groups": [
+              {
+                "group": "Month-to-month",
+                "total_customers": 3875,
+                "churned_customers": 1655,
+                "valid_labels": 3875,
+                "churn_rate": 0.42709677,
+                "difference_pp": 16.17269
+              },
+              {
+                "group": "One year",
+                "total_customers": 1473,
+                "churned_customers": 166,
+                "valid_labels": 1473,
+                "churn_rate": 0.11269518,
+                "difference_pp": -15.267469
+              },
+              {
+                "group": "Two year",
+                "total_customers": 1695,
+                "churned_customers": 48,
+                "valid_labels": 1695,
+                "churn_rate": 0.028318584,
+                "difference_pp": -23.705129
+              }
+            ]
+          }
+        },
+        "model_comparison": null,
+        "missing_information": []
+      },
+      "presenter_takeaway": "Month-to-month customers have the highest rate and the largest churn count, but the relationship does not prove causation.",
+      "review_note": "Checked against the raw CSV: 1,655 / 3,875 = 42.71%; overall 1,869 / 7,043 = 26.54%."
+    },
+    {
+      "panel": "linear",
+      "title": "Did a more complex model predict better?",
+      "selection": "linear",
+      "comparison": "Linear regression",
+      "question": "Compare the supplied guided models using test MSPE or RMSE on their verified identical test rows. Did adding predictors and the interaction improve prediction? Name the model errors and one limitation. Distinguish the separate OLS fit from the guided comparison. Use no more than 100 words.",
+      "answer": "On verified identical test rows:\n\n- Mean baseline: MSPE 905.64; RMSE 30.09  \n- Simple tenure model: 860.95; 29.34  \n- Multiple model (tenure, Contract, InternetService): 108.63; 10.42  \n- Interaction model: 108.81; 10.43  \n\nAdding predictors greatly improved prediction versus the baseline and tenure-only model. Adding the interaction did not improve it; error increased slightly. The separate OLS fit reports coefficients and fit statistics for the multiple specification; the guided comparison evaluates candidate models on the common test set. Limitation: these are associations, not causal effects, and future test performance may differ.",
+      "error": null,
+      "context_hash": "11dfdfb0cb36113dfeddde3e8f72867ea071498be38a8180a72b519a93dae1c7",
+      "aggregate_context": {
+        "action": "chat",
+        "analysis": "Linear regression",
+        "calculated_result": {
+          "action": "explain",
+          "result": "linear",
+          "column_names": [
+            "MonthlyCharges",
+            "tenure",
+            "Contract",
+            "InternetService"
+          ],
+          "aggregates": {
+            "outcome": "MonthlyCharges",
+            "predictors": [
+              "tenure",
+              "Contract",
+              "InternetService"
+            ],
+            "interaction": null,
+            "training_rows": 5634,
+            "test_rows": 1409,
+            "excluded": 0,
+            "r_squared": 0.86993487,
+            "adjusted_r_squared": 0.86981932,
+            "f_statistic": 7528.5257,
+            "f_pvalue": 0.0,
+            "training_mse": 117.73583,
+            "test_mspe": 108.6256,
+            "test_rmse": 10.42236,
+            "test_r_squared": 0.88002138,
+            "coefficients": [
+              {
+                "term": "Intercept",
+                "Coefficient": 49.22209,
+                "Standard error": 0.31733338,
+                "t-statistic": 155.11161,
+                "p-value": 0.0,
+                "95% CI lower": 48.599994,
+                "95% CI upper": 49.844186
+              },
+              {
+                "term": "tenure",
+                "Coefficient": 0.18612014,
+                "Standard error": 0.0084699866,
+                "t-statistic": 21.974077,
+                "p-value": 9.5811445e-103,
+                "95% CI lower": 0.1695157,
+                "95% CI upper": 0.20272457
+              },
+              {
+                "term": "Contract = One year",
+                "Coefficient": 4.7106742,
+                "Standard error": 0.43302163,
+                "t-statistic": 10.878612,
+                "p-value": 2.7202882e-27,
+                "95% CI lower": 3.8617848,
+                "95% CI upper": 5.5595635
+              },
+              {
+                "term": "Contract = Two year",
+                "Coefficient": 6.6458131,
+                "Standard error": 0.51764627,
+                "t-statistic": 12.838522,
+                "p-value": 3.3060921e-37,
+                "95% CI lower": 5.6310268,
+                "95% CI upper": 7.6605994
+              },
+              {
+                "term": "InternetService = Fiber optic",
+                "Coefficient": 34.379081,
+                "Standard error": 0.33926542,
+                "t-statistic": 101.33388,
+                "p-value": 0.0,
+                "95% CI lower": 33.71399,
+                "95% CI upper": 35.044173
+              },
+              {
+                "term": "InternetService = No",
+                "Coefficient": -37.661523,
+                "Standard error": 0.40900724,
+                "t-statistic": -92.080333,
+                "p-value": 0.0,
+                "95% CI lower": -38.463335,
+                "95% CI upper": -36.859711
+              }
+            ],
+            "coefficients_omitted": 0
+          }
+        },
+        "model_comparison": {
+          "action": "compare",
+          "comparison": "Linear regression",
+          "column_names": [
+            "MonthlyCharges",
+            "tenure",
+            "Contract",
+            "InternetService"
+          ],
+          "aggregates": {
+            "outcome": "MonthlyCharges",
+            "predictors": [
+              "tenure",
+              "Contract",
+              "InternetService"
+            ],
+            "simple_predictor": "tenure",
+            "interaction": [
+              "tenure",
+              "Contract"
+            ],
+            "same_training_and_test_rows": true,
+            "training_rows": 5634,
+            "test_rows": 1409,
+            "training_mean_baseline": 64.864253,
+            "models": [
+              {
+                "Model": "Mean baseline",
+                "Coefficients": 1,
+                "Training MSE": 905.20673,
+                "Test MSPE": 905.63744,
+                "Test RMSE": 30.093811,
+                "Test R²": -0.00029028431,
+                "MSPE reduction vs baseline (%)": 0.0
+              },
+              {
+                "Model": "Simple",
+                "Coefficients": 2,
+                "Training MSE": 846.89693,
+                "Test MSPE": 860.94569,
+                "Test RMSE": 29.341876,
+                "Test R²": 0.049072433,
+                "MSPE reduction vs baseline (%)": 4.9348392
+              },
+              {
+                "Model": "Multiple",
+                "Coefficients": 6,
+                "Training MSE": 117.73583,
+                "Test MSPE": 108.6256,
+                "Test RMSE": 10.42236,
+                "Test R²": 0.88002138,
+                "MSPE reduction vs baseline (%)": 88.00562
+              },
+              {
+                "Model": "Interaction",
+                "Coefficients": 8,
+                "Training MSE": 117.44154,
+                "Test MSPE": 108.81235,
+                "Test RMSE": 10.431316,
+                "Test R²": 0.87981511,
+                "MSPE reduction vs baseline (%)": 87.984999
+              }
+            ],
+            "unavailable_models": []
+          }
+        },
+        "missing_information": []
+      },
+      "presenter_takeaway": "Adding predictors helped; adding the interaction did not improve this test-set result.",
+      "review_note": "Compared on identical held-out rows: test MSPE 905.64 baseline, 860.95 simple, 108.63 multiple, 108.81 interaction. One fixed split does not guarantee future performance."
+    },
+    {
+      "panel": "confusion",
+      "title": "What do prediction mistakes mean for the business?",
+      "selection": "confusion",
+      "comparison": null,
+      "question": "At the supplied 0.50 cutoff, explain TN, FP, FN, and TP using the actual counts. Explain precision versus recall with their supplied values, and one tradeoff from changing the cutoff. Treat any costs as hypothetical assumptions and do not recommend an optimized cutoff. Use no more than 110 words.",
+      "answer": "At the 0.50 cutoff, among 1,409 test rows:\n\n- **TN = 912:** correctly predicted “No” churn.\n- **FP = 123:** predicted “Yes,” but actual churn was “No.”\n- **FN = 193:** predicted “No,” but actual churn was “Yes.”\n- **TP = 181:** correctly predicted “Yes” churn.\n\n**Precision = 0.595 (59.5%)**: among flagged customers, about 59.5% actually churned. **Recall = 0.484 (48.4%)**: the model caught about 48.4% of actual churners. These are different: precision concerns flagged predictions; recall concerns all actual positives.\n\nRaising the cutoff would typically flag fewer customers, potentially reducing false positives but increasing missed churners (false negatives). The stated costs—$1 per false positive and $5 per false negative—are hypothetical assumptions, not an optimized policy recommendation.",
+      "error": null,
+      "context_hash": "898d196fcc3816690c843dbbc8c6b3ebd599b9445bc5de3d7d8eafa24b152f06",
+      "aggregate_context": {
+        "action": "chat",
+        "analysis": "Confusion matrix and retention costs",
+        "calculated_result": {
+          "action": "explain",
+          "result": "confusion",
+          "column_names": [
+            "Churn"
+          ],
+          "aggregates": {
+            "outcome": "Churn",
+            "positive_class": "Yes",
+            "test_rows": 1409,
+            "cutoff": 0.5,
+            "training_prevalence": 0.26535321,
+            "test_auc": 0.8329187,
+            "metrics": {
+              "TN": 912,
+              "FP": 123,
+              "FN": 193,
+              "TP": 181,
+              "Accuracy": 0.77572747,
+              "Misclassification": 0.22427253,
+              "Precision": 0.59539474,
+              "Recall / TPR": 0.48395722,
+              "TNR": 0.88115942,
+              "FPR": 0.11884058,
+              "FNR": 0.51604278
+            },
+            "false_positive_cost": 1.0,
+            "false_negative_cost": 5.0,
+            "policy_comparison": [
+              {
+                "Policy": "Selected",
+                "Cutoff": 0.5,
+                "Flagged": 304,
+                "Actual positives caught": 181,
+                "Actual positives missed": 193,
+                "FP": 123,
+                "Estimated cost ($)": 1088.0
+              },
+              {
+                "Policy": "0.50",
+                "Cutoff": 0.5,
+                "Flagged": 304,
+                "Actual positives caught": 181,
+                "Actual positives missed": 193,
+                "FP": 123,
+                "Estimated cost ($)": 1088.0
+              },
+              {
+                "Policy": "Training prevalence",
+                "Cutoff": 0.26535321,
+                "Flagged": 613,
+                "Actual positives caught": 298,
+                "Actual positives missed": 76,
+                "FP": 315,
+                "Estimated cost ($)": 695.0
+              }
+            ],
+            "costs_are_assumptions": true
+          }
+        },
+        "model_comparison": null,
+        "missing_information": []
+      },
+      "generated_at": "2026-12-08T21:59:38.729606+00:00",
+      "presenter_takeaway": "The model catches 48.4% of churners at cutoff 0.50, so accuracy alone misses an important weakness.",
+      "review_note": "Verified 1,409 test rows: TN 912, FP 123, FN 193, TP 181. Precision = 181/304 = 59.5%; recall = 181/374 = 48.4%. Costs remain assumptions."
+    },
+    {
+      "panel": "overall",
+      "title": "What should the business test next?",
+      "selection": "overall",
+      "comparison": null,
+      "question": "Based on the clearly separated completed results, propose one small, voluntary retention pilot for the Telco business. Use four short labeled parts: Action, Evidence, Measure, Missing information. Include a comparison/control group and do not invent ROI or a churn reduction. Keep it under 110 words.",
+      "answer": "**Action:** Invite a randomly selected sample of month-to-month customers to a voluntary contract-review consultation; leave a comparable randomly selected month-to-month group uninvited.\n\n**Evidence:** Month-to-month customers had a 42.7% churn rate versus 26.5% overall, an association supported by the reported chi-square test. This does not show that consultations cause retention.\n\n**Measure:** Compare subsequent churn rates between invitation groups, tracking participation and adverse effects. Prespecify the follow-up period and analyze by invitation assignment.\n\n**Missing information:** Pilot duration, eligible-customer volume, outreach costs, staffing capacity, consent/privacy requirements, contract economics, margins, and the business-defined practical success threshold are unavailable.",
+      "error": null,
+      "context_hash": "4ec9bf31f1ca9d079935fa3259f4d03500ba2e34391851f55a6344126d8b0cce",
+      "aggregate_context": {
+        "action": "chat",
+        "completed_results": [
+          {
+            "result": "overview",
+            "column_names": [
+              "gender",
+              "SeniorCitizen",
+              "Partner",
+              "Dependents",
+              "tenure",
+              "PhoneService",
+              "MultipleLines",
+              "InternetService",
+              "OnlineSecurity",
+              "OnlineBackup",
+              "DeviceProtection",
+              "TechSupport",
+              "StreamingTV",
+              "StreamingMovies",
+              "Contract",
+              "PaperlessBilling",
+              "PaymentMethod",
+              "MonthlyCharges",
+              "TotalCharges",
+              "Churn"
+            ],
+            "scope": "Current shared dataset; quality aggregates only, not the selected column chart.",
+            "summary": {
+              "row_count": 7043,
+              "column_count": 21,
+              "duplicate_rows_beyond_first": 0,
+              "columns": [
+                {
+                  "Column": "gender",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "SeniorCitizen",
+                  "Inferred type": "int64",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "Partner",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "Dependents",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "tenure",
+                  "Inferred type": "int64",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "PhoneService",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "MultipleLines",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "InternetService",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "OnlineSecurity",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "OnlineBackup",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "DeviceProtection",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "TechSupport",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "StreamingTV",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "StreamingMovies",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "Contract",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "PaperlessBilling",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "PaymentMethod",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "MonthlyCharges",
+                  "Inferred type": "float64",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                },
+                {
+                  "Column": "TotalCharges",
+                  "Inferred type": "str",
+                  "Missing count": 11,
+                  "Missing percentage": 0.0015618344
+                },
+                {
+                  "Column": "Churn",
+                  "Inferred type": "str",
+                  "Missing count": 0,
+                  "Missing percentage": 0.0
+                }
+              ],
+              "columns_not_shared": 1,
+              "missing_definition": "Nulls and whitespace-only cells"
+            }
+          },
+          {
+            "result": "churn",
+            "column_names": [
+              "Churn",
+              "Contract"
+            ],
+            "scope": "Current shared dataset within the stated churn filters; rates use valid binary outcomes.",
+            "summary": {
+              "outcome": "Churn",
+              "positive_class": "yes",
+              "group_by": "Contract",
+              "filter": null,
+              "total_customers": 7043,
+              "valid_outcomes": 7043,
+              "churned_customers": 1869,
+              "overall_rate": 0.26536987,
+              "highest_rate_groups": [
+                {
+                  "group": "Month-to-month",
+                  "total_customers": 3875,
+                  "churned_customers": 1655,
+                  "valid_labels": 3875,
+                  "churn_rate": 0.42709677,
+                  "difference_pp": 16.17269
+                }
+              ],
+              "most_churned_groups": [
+                {
+                  "group": "Month-to-month",
+                  "total_customers": 3875,
+                  "churned_customers": 1655,
+                  "valid_labels": 3875,
+                  "churn_rate": 0.42709677,
+                  "difference_pp": 16.17269
+                }
+              ]
+            }
+          },
+          {
+            "result": "chi_square",
+            "column_names": [
+              "Churn",
+              "Contract"
+            ],
+            "scope": "Current churn grouping and filters; valid outcomes and nonmissing groups only.",
+            "summary": {
+              "outcome": "Churn",
+              "group_by": "Contract",
+              "filter": null,
+              "statistic": 1184.5966,
+              "degrees_of_freedom": 2,
+              "p_value": 5.8630383e-258,
+              "rows_used": 7043,
+              "expected_cells_below_five": 0,
+              "missing_groups_excluded": true
+            }
+          },
+          {
+            "result": "linear",
+            "column_names": [
+              "MonthlyCharges",
+              "tenure",
+              "Contract",
+              "InternetService"
+            ],
+            "scope": "Standalone OLS fit; its own training and held-out rows, not confirmed equal to other fits.",
+            "summary": {
+              "outcome": "MonthlyCharges",
+              "predictors": [
+                "tenure",
+                "Contract",
+                "InternetService"
+              ],
+              "interaction": null,
+              "training_rows": 5634,
+              "test_rows": 1409,
+              "excluded": 0,
+              "r_squared": 0.86993487,
+              "adjusted_r_squared": 0.86981932,
+              "f_statistic": 7528.5257,
+              "f_pvalue": 0.0,
+              "training_mse": 117.73583,
+              "test_mspe": 108.6256,
+              "test_rmse": 10.42236,
+              "test_r_squared": 0.88002138
+            }
+          },
+          {
+            "result": "linear_comparison",
+            "column_names": [
+              "MonthlyCharges",
+              "tenure",
+              "Contract",
+              "InternetService"
+            ],
+            "scope": "Compare only the models in this result: identical training and test rows are verified.",
+            "summary": {
+              "outcome": "MonthlyCharges",
+              "predictors": [
+                "tenure",
+                "Contract",
+                "InternetService"
+              ],
+              "simple_predictor": "tenure",
+              "interaction": [
+                "tenure",
+                "Contract"
+              ],
+              "same_training_and_test_rows": true,
+              "training_rows": 5634,
+              "test_rows": 1409,
+              "training_mean_baseline": 64.864253,
+              "models": [
+                {
+                  "Model": "Mean baseline",
+                  "Coefficients": 1,
+                  "Training MSE": 905.20673,
+                  "Test MSPE": 905.63744,
+                  "Test RMSE": 30.093811,
+                  "Test R²": -0.00029028431,
+                  "MSPE reduction vs baseline (%)": 0.0
+                },
+                {
+                  "Model": "Simple",
+                  "Coefficients": 2,
+                  "Training MSE": 846.89693,
+                  "Test MSPE": 860.94569,
+                  "Test RMSE": 29.341876,
+                  "Test R²": 0.049072433,
+                  "MSPE reduction vs baseline (%)": 4.9348392
+                },
+                {
+                  "Model": "Multiple",
+                  "Coefficients": 6,
+                  "Training MSE": 117.73583,
+                  "Test MSPE": 108.6256,
+                  "Test RMSE": 10.42236,
+                  "Test R²": 0.88002138,
+                  "MSPE reduction vs baseline (%)": 88.00562
+                },
+                {
+                  "Model": "Interaction",
+                  "Coefficients": 8,
+                  "Training MSE": 117.44154,
+                  "Test MSPE": 108.81235,
+                  "Test RMSE": 10.431316,
+                  "Test R²": 0.87981511,
+                  "MSPE reduction vs baseline (%)": 87.984999
+                }
+              ],
+              "unavailable_models": []
+            }
+          },
+          {
+            "result": "logistic",
+            "column_names": [
+              "Churn",
+              "tenure",
+              "MonthlyCharges",
+              "Contract",
+              "InternetService"
+            ],
+            "scope": "Current logistic fit; AUC is held-out performance, deviance/AIC/BIC describe training fit.",
+            "summary": {
+              "outcome": "Churn",
+              "positive_class": "Yes",
+              "predictors": [
+                "tenure",
+                "MonthlyCharges",
+                "Contract",
+                "InternetService"
+              ],
+              "training_rows": 5634,
+              "test_rows": 1409,
+              "excluded": 0,
+              "parameters": 7,
+              "deviance": 4847.0965,
+              "aic": 4861.0965,
+              "bic": 4907.5526,
+              "auc": 0.8329187
+            }
+          },
+          {
+            "result": "confusion",
+            "column_names": [
+              "Churn"
+            ],
+            "scope": "Current logistic held-out test rows and selected cutoff; editable costs are assumptions.",
+            "summary": {
+              "outcome": "Churn",
+              "positive_class": "Yes",
+              "test_rows": 1409,
+              "cutoff": 0.5,
+              "training_prevalence": 0.26535321,
+              "test_auc": 0.8329187,
+              "metrics": {
+                "TN": 912,
+                "FP": 123,
+                "FN": 193,
+                "TP": 181,
+                "Accuracy": 0.77572747,
+                "Misclassification": 0.22427253,
+                "Precision": 0.59539474,
+                "Recall / TPR": 0.48395722,
+                "TNR": 0.88115942,
+                "FPR": 0.11884058,
+                "FNR": 0.51604278
+              },
+              "false_positive_cost": 1.0,
+              "false_negative_cost": 5.0,
+              "policy_comparison": [
+                {
+                  "Policy": "Selected",
+                  "Cutoff": 0.5,
+                  "Flagged": 304,
+                  "Actual positives caught": 181,
+                  "Actual positives missed": 193,
+                  "FP": 123,
+                  "Estimated cost ($)": 1088.0
+                },
+                {
+                  "Policy": "0.50",
+                  "Cutoff": 0.5,
+                  "Flagged": 304,
+                  "Actual positives caught": 181,
+                  "Actual positives missed": 193,
+                  "FP": 123,
+                  "Estimated cost ($)": 1088.0
+                },
+                {
+                  "Policy": "Training prevalence",
+                  "Cutoff": 0.26535321,
+                  "Flagged": 613,
+                  "Actual positives caught": 298,
+                  "Actual positives missed": 76,
+                  "FP": 315,
+                  "Estimated cost ($)": 695.0
+                }
+              ],
+              "costs_are_assumptions": true
+            }
+          }
+        ],
+        "scope_note": "Each result has its own population, filters and evaluation scope. Separate comments are not linked to customer rows. Category aliases are local to each result. Cohorts across different analyses are not confirmed identical.",
+        "missing_results": [
+          {
+            "result": "Customer segments",
+            "tab": "Segments & Similarity",
+            "step": "Choose features and click Build segments."
+          },
+          {
+            "result": "Sentiment analysis",
+            "tab": "Text & Sentiment",
+            "step": "Choose a text column and click Analyze text; labeled samples also work."
+          }
+        ]
+      },
+      "generated_at": "2026-12-08T21:59:40.899536+00:00",
+      "presenter_takeaway": "Test a small voluntary outreach pilot with a randomized comparison group before claiming that it reduces churn.",
+      "review_note": "The recommendation is a hypothesis. Neither the group comparison nor a regression proves that the proposed consultation improves retention."
+    }
+  ],
+  "api_requests_made": 4,
+  "local_validation_rejections": 4
+}
